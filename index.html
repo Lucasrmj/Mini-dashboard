@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+  <header>
+    <h1>Mini Dashboard</h1>
+
+    <div class="actions">
+      <button id="toggle-theme">🌙</button>
+      <button id="refresh">Atualizar dados</button>
+    </div>
+  </header>
+
+  <main class="cards">
+    <div class="card">
+      <h3>Usuários</h3>
+      <span id="users">120</span>
+    </div>
+
+    <div class="card">
+      <h3>Vendas</h3>
+      <span id="sales">45</span>
+    </div>
+
+    <div class="card">
+      <h3>Acessos</h3>
+      <span id="views">980</span>
+    </div>
+  </main>
+
+  <div id="loader" class="loader hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
